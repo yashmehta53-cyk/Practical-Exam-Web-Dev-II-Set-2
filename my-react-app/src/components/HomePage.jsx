@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-function App() {
+function HomePage() {
   const [count, setCount] = useState(0);
 
   const increment = () => setCount(count + 1);
@@ -21,4 +21,4 @@ function App() {
   );
 }
 
-export default App;
+export default HomePage;
